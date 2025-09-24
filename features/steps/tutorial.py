@@ -14,7 +14,7 @@ def step_impl(context):
 
 @given('i am a player and want to start a game')
 def step_impl(context):
-    pass
+    game_user = User('Steve')
 
 @when('i initiate the game command')
 def step_impl(context):
